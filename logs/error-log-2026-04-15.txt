@@ -1,0 +1,266 @@
+
+[15/4/2026, 10:14:59 am]
+User: Admin
+Error: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[15/4/2026, 10:14:59 am]
+User: Logout Test
+Error: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:19:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:18:7
+
+-------------------------------------------------------
+
+[15/4/2026, 10:16:41 am]
+User: Logout Test
+Error: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:19:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:18:7
+
+-------------------------------------------------------
+
+[15/4/2026, 10:17:34 am]
+User: Admin
+Error: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[15/4/2026, 10:19:41 am]
+User: Admin
+Error: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[15/4/2026, 10:20:42 am]
+User: Dashboard Visibility
+Error: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for navigation to finish...
+
+Stack: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for navigation to finish...
+
+    at DashboardPage.isDashboardVisible (D:\OrangePlaywright\pages\dashboardPage.js:11:33)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:25:45
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[15/4/2026, 10:20:42 am]
+User: Logout Test
+Error: expect(received).toBeTruthy()
+
+Received: false
+Stack: Error: expect(received).toBeTruthy()
+
+Received: false
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:26:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[15/4/2026, 10:24:37 am]
+User: Logout Test
+Error: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:19:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:18:7
+
+-------------------------------------------------------
+
+[15/4/2026, 10:30:20 am]
+User: Dashboard Visibility
+Error: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for" https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate" navigation to finish...
+    - navigated to "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index"
+
+Stack: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for" https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate" navigation to finish...
+    - navigated to "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index"
+
+    at DashboardPage.isDashboardVisible (D:\OrangePlaywright\pages\dashboardPage.js:11:33)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:25:45
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[15/4/2026, 10:30:20 am]
+User: Logout Test
+Error: expect(received).toBeTruthy()
+
+Received: false
+Stack: Error: expect(received).toBeTruthy()
+
+Received: false
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:26:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[15/4/2026, 10:37:39 am]
+User: Dashboard Visibility
+Error: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+
+Stack: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+
+    at DashboardPage.isDashboardVisible (D:\OrangePlaywright\pages\dashboardPage.js:11:33)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:27:43
+    at D:\OrangePlaywright\tests\myInfo.spec.js:24:5
+
+-------------------------------------------------------
+
+[15/4/2026, 11:15:13 am]
+User: Admin
+Error: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[15/4/2026, 11:15:26 am]
+User: Logout Test
+Error: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:19:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:18:7
+
+-------------------------------------------------------
+
+[15/4/2026, 11:20:16 am]
+User: Admin
+Error: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[15/4/2026, 11:20:20 am]
+User: Logout Test
+Error: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:19:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:18:7
+
+-------------------------------------------------------
+
+[15/4/2026, 11:26:21 am]
+User: Admin
+Error: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[15/4/2026, 11:26:41 am]
+User: Logout Test
+Error: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Test timeout of 150000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:19:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:18:7
+
+-------------------------------------------------------

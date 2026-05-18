@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://opensource-demo.orangehrmlive.com/",
+    "username": "Admin",
+    "password": "admin123",
+    "expected": "valid"
+  },
+  {
+    "url": "https://opensource-demo.orangehrmlive.com/",
+    "username": "InvalidUser",
+    "password": "InvalidPassword",
+    "expected": "invalid"
+  }
+]

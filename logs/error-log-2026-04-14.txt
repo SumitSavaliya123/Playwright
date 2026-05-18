@@ -1,0 +1,762 @@
+
+[14/4/2026, 2:30:09 pm]
+User: Admin
+Error: logError is not defined
+Stack: ReferenceError: logError is not defined
+    at DashboardPage.isDashboardVisible (D:\OrangePlaywright\pages\dashboardPage.js:22:7)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at processImmediate (node:internal/timers:459:9)
+    at process.callbackTrampoline (node:internal/async_hooks:130:17)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:26:27
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+
+-------------------------------------------------------
+
+[14/4/2026, 2:53:08 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:485:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:52:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:51:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 3:04:47 pm]
+User: Admin
+Error: Failed to select gender "male": page.waitForTimeout: Test timeout of 30000ms exceeded.
+Stack: Error: Failed to select gender "male": page.waitForTimeout: Test timeout of 30000ms exceeded.
+    at MyInfoPage.selectGender (D:\OrangePlaywright\pages\myInfoPage.js:203:9)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at processImmediate (node:internal/timers:459:9)
+    at process.callbackTrampoline (node:internal/async_hooks:130:17)
+    at MyInfoPage.saveForm (D:\OrangePlaywright\pages\myInfoPage.js:314:7)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:48:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:47:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+
+-------------------------------------------------------
+
+[14/4/2026, 4:04:53 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:478:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:52:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:51:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:07:39 pm]
+User: Admin
+Error: logError is not defined
+Stack: ReferenceError: logError is not defined
+    at DashboardPage.isDashboardVisible (D:\OrangePlaywright\pages\dashboardPage.js:22:7)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:26:27
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:09:51 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:478:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:52:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:51:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:12:04 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:478:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:52:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:51:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:12:58 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:478:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:52:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:51:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:27:15 pm]
+User: Admin
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+Stack: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:26:27
+
+-------------------------------------------------------
+
+[14/4/2026, 4:28:43 pm]
+User: Admin
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+Stack: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:26:27
+
+-------------------------------------------------------
+
+[14/4/2026, 4:30:37 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:478:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:52:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:51:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:35:34 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:478:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:52:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:51:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:37:26 pm]
+User: Admin
+Error: this.page.waitFor is not a function
+Stack: TypeError: this.page.waitFor is not a function
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:18:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:14:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:39:20 pm]
+User: InvalidUser
+Error: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:14:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:14:25
+
+-------------------------------------------------------
+
+[14/4/2026, 4:39:31 pm]
+User: Admin
+Error: this.page.waitFor is not a function
+Stack: TypeError: this.page.waitFor is not a function
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:15:8)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:14:25
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:15
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:17
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:76:9)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:34)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:22
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:39:31 pm]
+User: InvalidUser
+Error: this.page.waitFor is not a function
+Stack: TypeError: this.page.waitFor is not a function
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:15:8)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:14:25
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:15
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:17
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:76:9)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:34)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:22
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:39:53 pm]
+User: Admin
+Error: this.page.waitFor is not a function
+Stack: TypeError: this.page.waitFor is not a function
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:15:8)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:14:25
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:15
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:17
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:76:9)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:34)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:22
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:39:54 pm]
+User: InvalidUser
+Error: this.page.waitFor is not a function
+Stack: TypeError: this.page.waitFor is not a function
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:15:8)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:14:25
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:15
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:17
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:76:9)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:34)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:22
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:40:26 pm]
+User: Admin
+Error: this.page.waitFor is not a function
+Stack: TypeError: this.page.waitFor is not a function
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:14:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:40:35 pm]
+User: InvalidUser
+Error: this.page.waitFor is not a function
+Stack: TypeError: this.page.waitFor is not a function
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:14:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 4:41:52 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:478:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:52:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:51:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 5:03:03 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:470:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 5:04:18 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:470:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 5:13:02 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:470:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 5:13:37 pm]
+User: Admin
+Error: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:14:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[14/4/2026, 5:14:16 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:470:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 5:55:58 pm]
+User: Admin
+Error: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:14:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[14/4/2026, 6:00:50 pm]
+User: InvalidUser
+Error: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:14:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[14/4/2026, 6:02:07 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:450:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 6:03:56 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:450:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 6:04:36 pm]
+User: InvalidUser
+Error: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:14:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[14/4/2026, 6:06:53 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:450:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 6:09:59 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:450:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 6:11:28 pm]
+User: InvalidUser
+Error: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[14/4/2026, 6:13:28 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:450:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 6:14:54 pm]
+User: InvalidUser
+Error: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[14/4/2026, 6:19:50 pm]
+User: Admin
+Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+Stack: Error: Error in handleAttachmentsSection(): ENOENT: no such file or directory, stat 'D:\OrangePlaywright\uploads\Screenshot (1).png'
+    at MyInfoPage.handleAttachmentsSection (D:\OrangePlaywright\pages\myInfoPage.js:450:9)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:46:7
+    at TestStepInfoImpl._runStepBody (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:502:14)
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:246:20
+    at D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:244:18
+    at TestTypeImpl._step (D:\OrangePlaywright\node_modules\playwright\lib\common\testType.js:241:12)
+    at D:\OrangePlaywright\tests\myInfo.spec.js:45:5
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:326:9
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (D:\OrangePlaywright\node_modules\playwright\lib\worker\timeoutManager.js:75:14)
+    at TestInfoImpl._runWithTimeout (D:\OrangePlaywright\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:297:5)
+    at WorkerMain.runTestGroup (D:\OrangePlaywright\node_modules\playwright\lib\worker\workerMain.js:203:9)
+    at process.<anonymous> (D:\OrangePlaywright\node_modules\playwright\lib\common\process.js:73:22)
+
+-------------------------------------------------------
+
+[14/4/2026, 6:21:09 pm]
+User: Admin
+Error: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------
+
+[14/4/2026, 6:27:15 pm]
+User: Dashboard Visibility
+Error: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for navigation to finish...
+    - navigated to "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index"
+
+Stack: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for navigation to finish...
+    - navigated to "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index"
+
+    at DashboardPage.isDashboardVisible (D:\OrangePlaywright\pages\dashboardPage.js:11:33)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:25:45
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[14/4/2026, 6:27:15 pm]
+User: Logout Test
+Error: expect(received).toBeTruthy()
+
+Received: false
+Stack: Error: expect(received).toBeTruthy()
+
+Received: false
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:26:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[14/4/2026, 6:30:19 pm]
+User: InvalidUser
+Error: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------

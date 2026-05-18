@@ -1,0 +1,48 @@
+
+[5/5/2026, 2:27:39 pm]
+User: Dashboard Visibility
+Error: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for navigation to finish...
+    - navigated to "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index"
+
+Stack: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for navigation to finish...
+    - navigated to "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index"
+
+    at DashboardPage.isDashboardVisible (D:\OrangePlaywright\pages\dashboardPage.js:11:33)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:25:45
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[5/5/2026, 2:27:39 pm]
+User: Logout Test
+Error: expect(received).toBeTruthy()
+
+Received: false
+Stack: Error: expect(received).toBeTruthy()
+
+Received: false
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:26:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[5/5/2026, 2:28:00 pm]
+User: Admin
+Error: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+Stack: page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://opensource-demo.orangehrmlive.com/", waiting until "load"
+
+    at LoginPage.goto (D:\OrangePlaywright\pages\loginPage.js:16:21)
+    at D:\OrangePlaywright\tests\loginOrange.spec.js:13:25
+
+-------------------------------------------------------

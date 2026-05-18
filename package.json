@@ -1,0 +1,27 @@
+{
+  "name": "orangeplaywright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test && npx allure generate allure-results --clean && npx allure open",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report",
+    "allure:generate": "npx allure-commandline generate allure-results --clean",
+    "allure:open": "npx allure-commandline open",
+    "allure:report": "npx allure-commandline generate allure-results --clean && npx allure-commandline open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "allure-playwright": "^3.7.1"
+  },
+  "dependencies": {
+    "allure-js-commons": "^3.7.1",
+    "xlsx": "^0.18.5"
+  }
+}
