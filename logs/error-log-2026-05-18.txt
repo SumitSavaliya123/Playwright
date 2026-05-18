@@ -1,0 +1,47 @@
+
+[18/5/2026, 11:14:23 am]
+User: Dashboard Visibility
+Error: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for navigation to finish...
+
+Stack: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.oxd-topbar-header-breadcrumb-module') to be visible
+    - waiting for navigation to finish...
+
+    at DashboardPage.isDashboardVisible (D:\OrangePlaywright\pages\dashboardPage.js:11:33)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:25:45
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[18/5/2026, 11:14:23 am]
+User: Logout Test
+Error: expect(received).toBeTruthy()
+
+Received: false
+Stack: Error: expect(received).toBeTruthy()
+
+Received: false
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:26:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
+
+[18/5/2026, 12:02:22 pm]
+User: Logout Test
+Error: locator.fill: Test timeout of 150000ms exceeded.
+Call log:
+  - waiting for locator('input[name="username"]')
+
+Stack: locator.fill: Test timeout of 150000ms exceeded.
+Call log:
+  - waiting for locator('input[name="username"]')
+
+    at LoginPage.login (D:\OrangePlaywright\pages\loginPage.js:21:30)
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:23:25
+    at D:\OrangePlaywright\tests\logoutTest.spec.js:22:7
+
+-------------------------------------------------------
